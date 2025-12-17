@@ -1,0 +1,6 @@
+C:\Users\Delta\source\repos\DVLDDataAccessLayer\bin\Debug\DVLDDataAccessLayer.dll
+C:\Users\Delta\source\repos\DVLDDataAccessLayer\bin\Debug\DVLDDataAccessLayer.pdb
+C:\Users\Delta\source\repos\DVLDDataAccessLayer\obj\Debug\DVLDDataAccessLayer.csproj.AssemblyReference.cache
+C:\Users\Delta\source\repos\DVLDDataAccessLayer\obj\Debug\DVLDDataAccessLayer.csproj.CoreCompileInputs.cache
+C:\Users\Delta\source\repos\DVLDDataAccessLayer\obj\Debug\DVLDDataAccessLayer.dll
+C:\Users\Delta\source\repos\DVLDDataAccessLayer\obj\Debug\DVLDDataAccessLayer.pdb
